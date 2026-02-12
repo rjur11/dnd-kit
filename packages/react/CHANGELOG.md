@@ -1,5 +1,16 @@
 # @dnd-kit/react
 
+## 0.3.0
+
+### Patch Changes
+
+- [#1883](https://github.com/clauderic/dnd-kit/pull/1883) [`5d64078`](https://github.com/clauderic/dnd-kit/commit/5d640782702b74da8be38cbd1e29271d04781854) Thanks [@github-actions](https://github.com/apps/github-actions)! - Add `dropAnimation` prop to the `DragOverlay` component to allow consumers to disable or customize the drop animation that plays when a drag operation ends. Set to `null` to disable, pass `{duration, easing}` to customize timing, or provide a custom animation function for full control.
+
+- Updated dependencies [[`5d64078`](https://github.com/clauderic/dnd-kit/commit/5d640782702b74da8be38cbd1e29271d04781854)]:
+  - @dnd-kit/dom@0.3.0
+  - @dnd-kit/abstract@0.3.0
+  - @dnd-kit/state@0.3.0
+
 ## 0.2.4
 
 ### Patch Changes
